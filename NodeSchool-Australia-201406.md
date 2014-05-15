@@ -18,7 +18,7 @@
 
 **Lurkers** (interested, keep me informed):
 
-*
+* [@balupton](https://github.com/balupton) — possibly in Berlin during June, if not, happy to be mentor
 
 ### Melbourne
 
