@@ -18,6 +18,7 @@
 * [@DamonOehlman](https://github.com/DamonOehlman)
 * [@rprieto](https://github.com/rprieto)
 * [@rvagg](https://github.com/rvagg)
+* [@JedWatson](https://github.com/JedWatson)
 
 **Lurkers** (interested, keep me informed):
 
