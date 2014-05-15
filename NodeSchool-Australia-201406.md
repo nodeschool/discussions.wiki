@@ -1,0 +1,63 @@
+# NodeSchool Australia 201406
+
+**Coordinated NodeSchool, see issue #294 for context**
+
+## Locations and personnel
+
+### Sydney
+
+**Coordinator(s):** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
+**Where:** NICTA Garden Street, Eveleigh NSW 2015<br>
+**Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)
+
+**Mentors:**
+
+* [@DamonOehlman](https://github.com/DamonOehlman)
+* [@rprieto](https://github.com/rprieto)
+* [@rvagg](https://github.com/rvagg)
+
+**Lurkers** (interested, keep me informed):
+
+*
+
+### Melbourne
+
+**Coordinator(s):** <br>
+**Where:** <br>
+**Location POC:** 
+
+**Mentors:**
+
+*
+
+**Lurkers** (interested, keep me informed):
+
+*
+
+### Brisbane
+
+**Coordinator(s):** <br>
+**Where:** <br>
+**Location POC:** 
+
+**Mentors:**
+
+*
+
+**Lurkers** (interested, keep me informed):
+
+*
+
+### Hobart
+
+**Coordinator(s):** [@joshgillies](https://github.com/joshgillies)<br>
+**Where:** <br>
+**Location POC:** 
+
+**Mentors:**
+
+* [@joshgillies](https://github.com/joshgillies)
+
+**Lurkers** (interested, keep me informed):
+
+*
