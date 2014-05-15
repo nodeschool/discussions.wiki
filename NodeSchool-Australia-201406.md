@@ -41,6 +41,7 @@
 **Location POC:** 
 
 **Mentors:**
+* [@korynunn](https://github.com/korynunn)
 
 *
 
