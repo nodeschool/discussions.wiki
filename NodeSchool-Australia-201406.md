@@ -56,7 +56,7 @@
 
 **Lurkers** (interested, keep me informed):
 
-*
+* [@AnnaGerber](https://github.com/AnnaGerber)
 
 ### Hobart
 
