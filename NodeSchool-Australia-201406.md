@@ -8,7 +8,10 @@
 
 **Coordinator(s):** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
 **Where:** NICTA Garden Street, Eveleigh NSW 2015<br>
-**Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)
+**Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)<br>
+**Venue capacity:** ?<br>
+**Estimated food budget:** ?<br>
+**Estimated drinks budget:** ?<br>
 
 **Mentors:**
 
@@ -19,6 +22,11 @@
 **Lurkers** (interested, keep me informed):
 
 * [@balupton](https://github.com/balupton) — possibly in Berlin during June, if not, happy to be mentor
+
+**Sponsors:**
+
+- NICTA: venue
+- Tabcorp: food/drinks to some extent, once budget is confirmed
 
 ### Melbourne
 
