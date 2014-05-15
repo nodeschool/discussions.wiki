@@ -57,6 +57,8 @@
 **Mentors:**
 
 * [@joshgillies](https://github.com/joshgillies)
+* [@jonnyscholes](https://github.com/jonnyscholes)
+* [@MattMS](https://github.com/MattMS)
 
 **Lurkers** (interested, keep me informed):
 
