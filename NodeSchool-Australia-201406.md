@@ -39,6 +39,7 @@
 
 * [@sidorares](https://github.com/sidorares)
 * [@SomeoneWeird](https://github.com/SomeoneWeird)
+* [@tarciosaraiva](https://github.com/tarciosaraiva)
 
 **Lurkers** (interested, keep me informed):
 
