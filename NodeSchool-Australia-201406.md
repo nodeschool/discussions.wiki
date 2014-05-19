@@ -43,7 +43,7 @@
 
 **Lurkers** (interested, keep me informed):
 
-*
+* [@PaulStef](https://github.com/Paulstef)
 
 ### Brisbane
 
