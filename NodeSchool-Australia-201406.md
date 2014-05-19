@@ -31,13 +31,13 @@
 
 ### Melbourne
 
-**Coordinator(s):** <br>
+**Coordinator(s):** [@sidorares](https://github.com/sidorares) <br>
 **Where:** <br>
 **Location POC:** 
 
 **Mentors:**
 
-*
+* [@sidorares](https://github.com/sidorares)
 
 **Lurkers** (interested, keep me informed):
 
