@@ -38,6 +38,7 @@
 **Mentors:**
 
 * [@sidorares](https://github.com/sidorares)
+* [@SomeoneWeird](https://github.com/SomeoneWeird)
 
 **Lurkers** (interested, keep me informed):
 
