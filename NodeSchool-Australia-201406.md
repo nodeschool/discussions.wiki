@@ -31,6 +31,7 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 * [@rprieto](https://github.com/rprieto)
 * [@rvagg](https://github.com/rvagg)
 * [@JedWatson](https://github.com/JedWatson)
+* [@nicholasf](https://github.com/nicholasf)
 
 **Lurkers** (interested, keep me informed):
 
