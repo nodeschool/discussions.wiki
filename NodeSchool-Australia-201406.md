@@ -9,7 +9,7 @@
 **Coordinator(s):** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
 **Where:** NICTA Garden Street, Eveleigh NSW 2015<br>
 **Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)<br>
-**Venue capacity:** ?<br>
+**Venue capacity:** 60<br>
 **Estimated food budget:** ?<br>
 **Estimated drinks budget:** ?<br>
 
@@ -28,6 +28,16 @@
 
 - NICTA: venue
 - Tabcorp: food/drinks to some extent, once budget is confirmed
+
+**Summary of event:**
+
+* $5 sign-up fee to discourage non-attendees, will be put towards refreshments (http://ti.to for signups)
+* 10am - ~4pm, lunch break in between (likely on-location)
+* Focus learnyounode for first 1/2 day, second 1/2 less structured, attendees can move on to one of the other core workshoppers or hover around learnyounode if they are struggling, it can devolve into a social occasion if need be!
+* Pair-programming encouraged, will attempt to pair up people who don't know each other and who have differing levels of experience
+* Experienced mentors available and hovering throughout
+* Snacks and drinks provided by sponsor
+* Lunch is also a sponsorship opportunity
 
 ### Melbourne
 
