@@ -32,8 +32,8 @@
 ### Melbourne
 
 **Coordinator(s):** [@sidorares](https://github.com/sidorares) <br>
-**Where:** <br>
-**Location POC:** 
+**Where:** SEEK (Head Office) Level 6, 541 St Kilda Road<br>
+**Location POC:** [@redbeard](https://github.com/redbeard)
 
 **Mentors:**
 
@@ -44,6 +44,10 @@
 **Lurkers** (interested, keep me informed):
 
 * [@PaulStef](https://github.com/Paulstef)
+
+**Sponsors:**
+
+- SEEK: venue
 
 ### Brisbane
 
