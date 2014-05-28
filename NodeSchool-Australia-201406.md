@@ -57,8 +57,8 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 ### Melbourne
 
 **Coordinator(s):** [@sidorares](https://github.com/sidorares) <br>
-**Where:** SEEK (Head Office) Level 6, 541 St Kilda Road<br>
-**Location POC:** [@redbeard](https://github.com/redbeard)
+**Where:** ThoughtWorks Level 23, 303 Collins Stree<br>
+**Location POC:** [@lfendy](https://github.com/lfendy)
 
 **Mentors:**
 
@@ -72,7 +72,8 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 
 **Sponsors:**
 
-- SEEK: venue
+- ThoughtWorks: venue, food, mentors
+- SEEK: mentors
 
 ### Brisbane
 
