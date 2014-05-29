@@ -1,4 +1,4 @@
-# NodeSchool Australia 21st June 2014
+# NodeSchool Australia<br/>21st June 2014
 
 **Coordinated NodeSchool, see [issue #294](https://github.com/nodeschool/discussions/issues/294) for context**
 
