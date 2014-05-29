@@ -1,6 +1,6 @@
 # NodeSchool Australia 201406
 
-**Coordinated NodeSchool, see issue #294 for context**
+**Coordinated NodeSchool, see [issue #294](https://github.com/nodeschool/discussions/issues/294) for context**
 
 ## For Sponsors
 
