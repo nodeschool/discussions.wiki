@@ -69,7 +69,7 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 **Lurkers** (interested, keep me informed):
 
 * [@PaulStef](https://github.com/Paulstef)
-* [@bamse](https://github.com/bamse16)
+* [@bamse16](https://github.com/bamse16)
 
 **Sponsors:**
 
