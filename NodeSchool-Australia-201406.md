@@ -91,6 +91,7 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 **Lurkers** (interested, keep me informed):
 
 * [@AnnaGerber](https://github.com/AnnaGerber)
+* [@kevdesign](https://github.com/kevdesign)
 
 ### Hobart
 
