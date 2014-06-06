@@ -13,9 +13,9 @@ Current coordinators & location contacts: @balupton @quesada @limist
 
 Current mentors for possible dates:
 
-- 21-22 June @balupton @timaschew (possibly @bergie)
-- 5-6 July @balupton @juliangruber @bergie
-- 12-13 July @balupton @juliangruber @bergie
+- 21 or 22 June @balupton @timaschew (possibly @bergie)
+- 5 or 6 July @balupton @juliangruber @bergie
+- 12 or 13 July @balupton @juliangruber @bergie
 
 Current sponsors: @HackerRetreat (venue, drinks)
 
