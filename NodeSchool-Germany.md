@@ -13,8 +13,6 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 - Coordinator(s): [@balupton](https://github.com/balupton)
 - Location Contacts: [@balupton](https://github.com/balupton)
-- Where: Hacker Retreat, Microsoft Ventures, Berlin
-- Venue capacity: ???
 
 ### Mentors:
 
