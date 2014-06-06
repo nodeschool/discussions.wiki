@@ -7,13 +7,15 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
-21st June 2014
-
 [View event details, register your interest, get a ticket.](https://ti.to/nodeschool/berlin-june-2014)
 
 Current coordinators & location contacts: @balupton @quesada @limist
 
-Current mentors: @balupton
+Current mentors for possible dates:
+
+- 21-22 June @balupton @timaschew 
+- 5-6 July @balupton @juliangruber
+- 12-13 July @balupton @juliangruber
 
 Current sponsors: @HackerRetreat (venue, drinks)
 
