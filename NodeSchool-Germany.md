@@ -20,7 +20,9 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 - [@balupton](https://github.com/balupton)
 
-### Lurkers (interested, keep me informed):
+### Possible Mentors (interested, keep me informed):
+
+- 
 
 ### Attendees/Students:
 
