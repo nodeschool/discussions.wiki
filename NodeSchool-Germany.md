@@ -33,4 +33,6 @@ Summary of event:
 - Experienced mentors available and hovering throughout
 
 
-## More locations welcome, edit this page to add them
+## More locations welcome
+
+[Edit this page to add them](./_edit)
