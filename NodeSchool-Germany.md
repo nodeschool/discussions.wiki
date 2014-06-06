@@ -19,10 +19,9 @@ Current sponsors: @HackerRetreat (venue, drinks)
 
 Current students:
 
-Possible mentors (interested, keep me informed): @bergie
+Possible mentors (interested, keep me informed): @bergie @juliangruber
 
 Possible students (interested, keep me informed):
-
 
 
 ## More locations welcome
