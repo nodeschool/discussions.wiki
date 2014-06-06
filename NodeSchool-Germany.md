@@ -23,7 +23,7 @@ Current students: 15 @HackerRetreat students, and you?
 
 Possible mentors (interested, keep me informed): @bergie @juliangruber
 
-Possible students (interested, keep me informed):
+Possible students (interested, keep me informed): [students should express interest on lanyrd](http://lanyrd.com/2014/nodeschoolberlin/)
 
 
 ## More locations welcome
