@@ -7,7 +7,7 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
-[Get your ticket and find out event details](https://ti.to/nodeschool/berlin-june-2014)
+[Ticket and event details](https://ti.to/nodeschool/berlin-june-2014)
 
 ### Details:
 
