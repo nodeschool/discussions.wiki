@@ -7,7 +7,7 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
-[Ticket and event details](https://ti.to/nodeschool/berlin-june-2014)
+[View event details, get your ticket, express your interest in attending](https://ti.to/nodeschool/berlin-june-2014)
 
 ### Details:
 
@@ -21,10 +21,6 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 - [@balupton](https://github.com/balupton)
 
 ### Possible Mentors (interested, keep me informed):
-
-- 
-
-### Attendees/Students:
 
 - 
 
