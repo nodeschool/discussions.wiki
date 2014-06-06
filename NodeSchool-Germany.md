@@ -17,7 +17,7 @@ Current mentors: @balupton
 
 Current sponsors: @HackerRetreat (venue, drinks)
 
-Current students:
+Current students: 15 @HackerRetreat students, and you?
 
 Possible mentors (interested, keep me informed): @bergie @juliangruber
 
