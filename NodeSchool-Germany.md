@@ -35,4 +35,4 @@ Summary of event:
 
 ## More locations welcome
 
-[Edit this page to add them](./_edit)
+[Edit this page to add them](https://github.com/nodeschool/discussions/wiki/NodeSchool-Germany/_edit)
