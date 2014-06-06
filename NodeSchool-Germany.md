@@ -22,6 +22,10 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ### Lurkers (interested, keep me informed):
 
+### Attendees/Students:
+
+- 
+
 ### Sponsors:
 
 - Hacker Retreat: venue?
