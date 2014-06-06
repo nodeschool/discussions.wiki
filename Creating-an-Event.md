@@ -1,4 +1,5 @@
-1. Create an issue for it for the country: `NodeSchool [Country`
+1. [Read this guide](http://nodeschool.io/host.html)
+1. Create an issue for it for the country: `NodeSchool [Country]`
 1. Create a wiki page for the country `NodeSchool [Country]`
 1. Use one of the other wiki pages and issues as the templates
 1. Get invited to the ti.to event page by posting your email [here](https://github.com/nodeschool/discussions/issues/319)
