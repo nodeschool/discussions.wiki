@@ -9,18 +9,18 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 [View event details, register your interest, get a ticket](https://ti.to/nodeschool/berlin-june-2014)
 
-### Details:
+Current coordinators & location contacts: @balupton @quesada @limist
 
-- Coordinator(s): [@balupton](https://github.com/balupton)
-- Location Contacts: [@balupton](https://github.com/balupton)
+Current mentors: @balupton
 
-### Mentors:
+Current sponsors: @HackerRetreat (venue, drinks)
 
-- [@balupton](https://github.com/balupton)
+Current attendees: @balupton @quesada @limist
 
-### Possible Mentors (interested, keep me informed):
+Possible mentors (interested, keep me informed):
 
-- 
+Possible students (interested, keep me informed):
+
 
 ### Sponsors:
 
