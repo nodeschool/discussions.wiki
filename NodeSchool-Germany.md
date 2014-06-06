@@ -1,6 +1,6 @@
 # [NodeSchool](http://nodeschool.io/) Germany<br/>21st June 2014
 
-**Coordinated NodeSchool, see [issue #294](https://github.com/nodeschool/discussions/issues/294) for context**
+**Coordinated NodeSchool, see [issue #318](https://github.com/nodeschool/discussions/issues/318) for context**
 
 
 ## For Sponsors
