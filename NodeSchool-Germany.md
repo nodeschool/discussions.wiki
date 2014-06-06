@@ -7,7 +7,7 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
-[View event details, register your interest, get a ticket](https://ti.to/nodeschool/berlin-june-2014)
+[View event details, register your interest, get a ticket.](https://ti.to/nodeschool/berlin-june-2014)
 
 Current coordinators & location contacts: @balupton @quesada @limist
 
