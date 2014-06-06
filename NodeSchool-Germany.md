@@ -17,17 +17,17 @@
 - Where: Probably: Hacker Retreat, Microsoft Ventures, Berlin
 - Venue capacity: ???
 
-### Mentors
+#### Mentors
 
 - [@balupton](https://github.com/balupton)
 
-### Lurkers (interested, keep me informed)
+#### Lurkers (interested, keep me informed)
 
-### Sponsors:
+#### Sponsors:
 
 - Hacker Retreat: venue?
 
-### Summary of event:
+#### Summary of event:
 
 - $5 sign-up fee to discourage non-attendees, will be put towards refreshments (http://ti.to for signups)
 - 10am - ~4pm, lunch break in between (likely on-location)
