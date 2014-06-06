@@ -7,13 +7,13 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
-[View event details, get your ticket, express your interest in attending](https://ti.to/nodeschool/berlin-june-2014)
+[View event details, register your interest, get a ticket](https://ti.to/nodeschool/berlin-june-2014)
 
 ### Details:
 
 - Coordinator(s): [@balupton](https://github.com/balupton)
 - Location Contacts: [@balupton](https://github.com/balupton)
-- Where: Probably: Hacker Retreat, Microsoft Ventures, Berlin
+- Where: Hacker Retreat, Microsoft Ventures, Berlin
 - Venue capacity: ???
 
 ### Mentors:
