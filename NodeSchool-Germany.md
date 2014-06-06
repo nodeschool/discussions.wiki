@@ -17,9 +17,9 @@ Current mentors: @balupton
 
 Current sponsors: @HackerRetreat (venue, drinks)
 
-Current attendees: @balupton @quesada @limist
+Current students:
 
-Possible mentors (interested, keep me informed):
+Possible mentors (interested, keep me informed): @bergie
 
 Possible students (interested, keep me informed):
 
