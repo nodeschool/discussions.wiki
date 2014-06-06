@@ -1,4 +1,4 @@
-Companies considering sponsoring NodeSchool should be aware of the following:
+Companies considering sponsoring NodeSchool events should be aware of the following:
 
 * These are **community** events
 * Attempts to co-opt an event are likely to backfire in PR terms
