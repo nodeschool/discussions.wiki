@@ -26,7 +26,7 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ### Sponsors:
 
-- Hacker Retreat: venue?
+- Hacker Retreat: venue
 
 
 ## More locations welcome
