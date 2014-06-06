@@ -1,6 +1,6 @@
 # [NodeSchool](http://nodeschool.io/) Germany<br/>21st June 2014
 
-Feedback and discussion welcome on [issue #318](https://github.com/nodeschool/discussions/issues/318) for context
+Feedback and discussion welcome on [issue #318](https://github.com/nodeschool/discussions/issues/318)
 
 Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discussions/wiki/Event-Sponsorship)
 
