@@ -1,4 +1,4 @@
-# [NodeSchool](http://nodeschool.io/) Germany<br/>21st June 2014
+# [NodeSchool](http://nodeschool.io/) Germany
 
 Feedback and discussion welcome on [issue #318](https://github.com/nodeschool/discussions/issues/318)
 
@@ -6,6 +6,8 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 
 ## Berlin
+
+21st June 2014
 
 [View event details, register your interest, get a ticket.](https://ti.to/nodeschool/berlin-june-2014)
 
