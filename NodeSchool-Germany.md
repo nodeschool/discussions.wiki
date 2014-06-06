@@ -24,10 +24,6 @@ Possible mentors (interested, keep me informed):
 Possible students (interested, keep me informed):
 
 
-### Sponsors:
-
-- Hacker Retreat: venue
-
 
 ## More locations welcome
 
