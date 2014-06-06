@@ -1,8 +1,8 @@
 # [NodeSchool](http://nodeschool.io/) Germany<br/>21st June 2014
 
-**Coordinated NodeSchool, see [issue #318](https://github.com/nodeschool/discussions/issues/318) for context**
+Coordinated NodeSchool, see [issue #318](https://github.com/nodeschool/discussions/issues/318) for context
 
-[Sponsors see our Events Sponsorship page](https://github.com/nodeschool/discussions/wiki/Event-Sponsorship)
+Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discussions/wiki/Event-Sponsorship)
 
 
 ## Berlin
