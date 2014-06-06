@@ -1,6 +1,6 @@
 NodeSchool events are community events, run by the community for the community, with the goal of a learning and mentoring experience focused around the [NodeSchool.io](http://nodeschool.io/) courses.
 
-Company involvement is welcomed, suggestions are:
+Company involvement is welcomed, suggestions:
 
 * Providing swag (stickers, freebies, shirts, etc)
 * Providing drinks, food, etc
@@ -8,7 +8,7 @@ Company involvement is welcomed, suggestions are:
 * Providing transport/flights/accommodation/couches for mentors that live a bit out of the way
 * Providing venue
 
-Notes are:
+Notes:
 
 * Attempts to co-opt an event are likely to backfire in PR terms
 * Developers are not likely to receive direct recruitment very well, so take it easy on that front!
