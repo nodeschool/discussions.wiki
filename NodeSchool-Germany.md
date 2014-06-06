@@ -2,32 +2,27 @@
 
 **Coordinated NodeSchool, see [issue #318](https://github.com/nodeschool/discussions/issues/318) for context**
 
-
-## For Sponsors
-
-[See our Events Sponsorship page](https://github.com/nodeschool/discussions/wiki/Event-Sponsorship)
+[Sponsors see our Events Sponsorship page](https://github.com/nodeschool/discussions/wiki/Event-Sponsorship)
 
 
-## Locations and personnel
-
-### Berlin
+## Berlin
 
 - Coordinator(s): [@balupton](https://github.com/balupton)
 - Location Contacts: [@balupton](https://github.com/balupton)
 - Where: Probably: Hacker Retreat, Microsoft Ventures, Berlin
 - Venue capacity: ???
 
-#### Mentors
+### Mentors
 
 - [@balupton](https://github.com/balupton)
 
-#### Lurkers (interested, keep me informed)
+### Lurkers (interested, keep me informed)
 
-#### Sponsors:
+### Sponsors:
 
 - Hacker Retreat: venue?
 
-#### Summary of event:
+### Summary of event:
 
 - $5 sign-up fee to discourage non-attendees, will be put towards refreshments (http://ti.to for signups)
 - 10am - ~4pm, lunch break in between (likely on-location)
@@ -36,4 +31,4 @@
 - Experienced mentors available and hovering throughout
 
 
-### More locations welcome, edit this page to add them
+## More locations welcome, edit this page to add them
