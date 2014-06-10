@@ -87,7 +87,7 @@
 ### Hobart
 
 **Coordinator(s):** [@joshgillies](https://github.com/joshgillies)<br>
-**Where:** Level 3, 13-17 Castray Esplanade, Hobart, TAS, 7000<br>
+**Where:** The Typewriter Factory - Level 3, 13-17 Castray Esplanade, Hobart, TAS, 7000<br>
 **Location POC:** [@joshgillies](https://github.com/joshgillies)<br>
 **Venue capacity:** 40<br>
 
