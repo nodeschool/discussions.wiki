@@ -87,15 +87,21 @@
 ### Hobart
 
 **Coordinator(s):** [@joshgillies](https://github.com/joshgillies)<br>
-**Where:** <br>
-**Location POC:** 
+**Where:** Level 3, 13-17 Castray Esplanade, Hobart, TAS, 7000<br>
+**Location POC:** [@joshgillies](https://github.com/joshgillies)<br>
+**Venue capacity:** 40<br>
+
+**Sponsors:**
+
+- ACS: venue and catering
 
 **Mentors:**
 
 * [@joshgillies](https://github.com/joshgillies)
 * [@jonnyscholes](https://github.com/jonnyscholes)
-* [@MattMS](https://github.com/MattMS)
 
 **Lurkers** (interested, keep me informed):
 
-*
+* [@MalucoMarinero](https://github.com/MalucoMarinero)
+* [@MattMS](https://github.com/MattMS) - In Byron Bay during the event. Happy to spearhead NodeSchool Byron Bay!
+* [@timheap](https://github.com/timheap)
