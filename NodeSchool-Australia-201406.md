@@ -60,7 +60,6 @@
 **Lurkers** (interested, keep me informed):
 
 * [@PaulStef](https://github.com/Paulstef)
-* [@bamse16](https://github.com/bamse16)
 
 **Sponsors:**
 
