@@ -7,3 +7,7 @@
 1. Create a ti.to page for your event
 1. Create a lanyrd.com page event for your event
 1. Add your event to [this spreadsheet](https://docs.google.com/a/github.com/spreadsheet/ccc?key=0AuOjlXjUrSbAdE1XRFJkeEJZQ1NSelhILUR0NXdBWUE#gid=0)
+
+---
+
+- There are images [here](https://github.com/nodeschool/nodeschool.github.io/tree/master/images) you can use
