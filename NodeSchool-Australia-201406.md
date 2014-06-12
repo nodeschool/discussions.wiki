@@ -9,12 +9,15 @@
 
 ### Sydney
 
-**Coordinator(s):** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
+https://ti.to/nodeschool/sydney-june-2014/
+
+**Coordinators:** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
 **Where:** NICTA Garden Street, Eveleigh NSW 2015<br>
 **Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)<br>
 **Venue capacity:** 60 attendees + 10 mentors<br>
-**Estimated food budget:** ?<br>
+**Estimated catering/food budget:** ?<br>
 **Estimated drinks budget:** ?<br>
+**Estimated snacks budget:** ?<br>
 
 **Mentors:**
 
@@ -47,11 +50,11 @@
 
 **Tasks:**
 
-[ ] get 70 stickers ready (@rvagg)
-[ ] find and lock-in catering for breakfast/lunch (@rprieto)
-[ ] get sponsorship material ready (banners, swag) (@rprieto + @DamonOehlman)
-[ ] make sure public WIFI is available (@DamonOehlman)
-[ ] prepare potential fallback (local mirror / folder with node_modules)
+- [ ] get 70 stickers ready (@rvagg)
+- [ ] find and lock-in catering for breakfast/lunch (@rprieto)
+- [ ] get sponsorship material ready (banners, swag) (@rprieto + @DamonOehlman)
+- [ ] make sure public WIFI is available (@DamonOehlman)
+- [ ] prepare potential fallback (local mirror / folder with node_modules)
 
 ### Melbourne
 
