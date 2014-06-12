@@ -12,7 +12,7 @@
 **Coordinator(s):** [@rprieto](https://github.com/rprieto) [@rvagg](https://github.com/rvagg) [@DamonOehlman](https://github.com/DamonOehlman)<br>
 **Where:** NICTA Garden Street, Eveleigh NSW 2015<br>
 **Location POC:** [@DamonOehlman](https://github.com/DamonOehlman)<br>
-**Venue capacity:** 60<br>
+**Venue capacity:** 60 attendees + 10 mentors<br>
 **Estimated food budget:** ?<br>
 **Estimated drinks budget:** ?<br>
 
@@ -33,7 +33,7 @@
 **Sponsors:**
 
 - NICTA: venue
-- Tabcorp: food/drinks to some extent, once budget is confirmed
+- Tabcorp: food/drinks
 
 **Summary of event:**
 
@@ -44,6 +44,14 @@
 * Experienced mentors available and hovering throughout
 * Snacks and drinks provided by sponsor
 * Lunch is also a sponsorship opportunity
+
+**Tasks:**
+
+[ ] get 70 stickers ready (@rvagg)
+[ ] find and lock-in catering for breakfast/lunch (@rprieto)
+[ ] get sponsorship material ready (banners, swag) (@rprieto + @DamonOehlman)
+[ ] make sure public WIFI is available (@DamonOehlman)
+[ ] prepare potential fallback (local mirror / folder with node_modules)
 
 ### Melbourne
 
