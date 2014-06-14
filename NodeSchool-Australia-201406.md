@@ -65,11 +65,11 @@ https://ti.to/nodeschool/sydney-june-2014/
 **Mentors:**
 
 * [@sidorares](https://github.com/sidorares)
-* [@SomeoneWeird](https://github.com/SomeoneWeird)
 * [@tarciosaraiva](https://github.com/tarciosaraiva)
 
 **Lurkers** (interested, keep me informed):
 
+* [@SomeoneWeird](https://github.com/SomeoneWeird) (need to check if I can come, if I can, I can mentor)
 * [@PaulStef](https://github.com/Paulstef)
 
 **Sponsors:**
