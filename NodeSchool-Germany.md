@@ -11,7 +11,7 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 Date: Saturday 28th of June
 
-Mentors: @balupton @juliangruber @bergie @timaschew
+Mentors: @balupton @bergie @timaschew
 
 Coordinators & location contacts: @balupton @quesada @limist
 
