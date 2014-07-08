@@ -66,6 +66,7 @@ https://ti.to/nodeschool/sydney-june-2014/
 
 * [@sidorares](https://github.com/sidorares)
 * [@tarciosaraiva](https://github.com/tarciosaraiva)
+* [@mlilley](https://github.com/mlilley)
 
 **Lurkers** (interested, keep me informed):
 
