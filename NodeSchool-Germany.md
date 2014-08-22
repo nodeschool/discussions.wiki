@@ -7,6 +7,8 @@ Sponsors see our [Events Sponsorship page](https://github.com/nodeschool/discuss
 
 ## Berlin
 
+[Repository over here](https://github.com/nodeschool/berlin)
+
 [View event details, register your interest, get a ticket.](http://lanyrd.com/2014/nodeschoolberlin)
 
 Date: Saturday 28th of June
