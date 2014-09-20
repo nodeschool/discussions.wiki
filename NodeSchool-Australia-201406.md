@@ -80,7 +80,7 @@ https://ti.to/nodeschool/sydney-june-2014/
 
 ### Brisbane
 
-**Coordinator(s):** <br>
+**Coordinator(s):** [@pajarraco](https://github.com/pajarraco)<br>
 **Where:** <br>
 **Location POC:** 
 
