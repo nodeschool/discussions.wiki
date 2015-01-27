@@ -7,7 +7,7 @@
 
 1.) Open the Node Command prompt: 
 
-![screenshot 2015-01-20 02 33 09](https://cloud.githubusercontent.com/assets/914122/5804828/bbf7c64e-a04c-11e4-8526-459b56db9c2a.png)
+![screenshot 2015-01-20 02 34 29](https://cloud.githubusercontent.com/assets/914122/5804848/f505cd3c-a04c-11e4-8680-025d46c45047.png)
 
 2.) Enter `node` or `npm` in the command line to run a script or install a package.
 
