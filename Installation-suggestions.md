@@ -31,3 +31,5 @@ $ brew install node
 If you don't feel like using homebrew you can also use the [Installer](http://nodejs.org/download/). However: Please note that the installer will setup your system in a way that requires you to install global packages as sudo.
 
 `npm install learnyounode -g` becomes `sudo npm install learnyounode -g`
+
+Note: In our experience it turned out that the `Installer` can come with a broken permissions (`EACCESS` errors). Perhaps the simplest way to deal with this is to [uninstall node](http://stackoverflow.com/questions/9044788/how-do-i-uninstall-nodejs-installed-from-pkg-mac-os-x) and reinstall it using `brew`
