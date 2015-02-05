@@ -1,13 +1,14 @@
-[[Windows]]
-[[Mac]]
-[[Ubuntu/Debian]]
+# System
+- [Windows](#windows)
+- [Mac](#mac)
+- [Ubuntu/Debian](#ubuntudebian)
 
-# Windows
+## Windows
 
 1. Use the [Installer](http://nodejs.org/download/) to install Node.js.
 2. Install [Git](https://msysgit.github.io/)
 
-## Starting
+### Starting
 
 1.) Open the Node Command prompt: 
 
@@ -21,7 +22,7 @@ $ npm install learnyounode -g
 
 
 
-# Mac
+## Mac
 
 [[|mac-brew]]
 If you have [homebrew](http://brew.sh/) installed it is recommended to use it to install node
@@ -38,7 +39,7 @@ If you don't feel like using homebrew you can also use the [Installer](http://no
 
 Note: In our experience it turned out that the `Installer` can come with a broken permissions (`EACCESS` errors). Perhaps the simplest way to deal with this is to [uninstall node](http://stackoverflow.com/questions/9044788/how-do-i-uninstall-nodejs-installed-from-pkg-mac-os-x) and reinstall it using `brew`
 
-# Ubuntu/Debian
+## Ubuntu/Debian
 
 The default repository of ubuntu comes with an old version of `node`. Follow the instructions here to make sure you end up with the latest: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions
 
