@@ -1,3 +1,7 @@
+[[Windows]]
+[[Mac]]
+[[Ubuntu/Debian]]
+
 # Windows
 
 1. Use the [Installer](http://nodejs.org/download/) to install Node.js.
@@ -33,3 +37,8 @@ If you don't feel like using homebrew you can also use the [Installer](http://no
 `npm install learnyounode -g` becomes `sudo npm install learnyounode -g`
 
 Note: In our experience it turned out that the `Installer` can come with a broken permissions (`EACCESS` errors). Perhaps the simplest way to deal with this is to [uninstall node](http://stackoverflow.com/questions/9044788/how-do-i-uninstall-nodejs-installed-from-pkg-mac-os-x) and reinstall it using `brew`
+
+# Ubuntu/Debian
+
+The default repository of ubuntu comes with an old version of `node`. Follow the instructions here to make sure you end up with the latest: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions
+
