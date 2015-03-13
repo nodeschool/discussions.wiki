@@ -47,6 +47,7 @@ The default repository of ubuntu comes with an old version of `node`. Follow the
 ## RaspberryPI
 
 @StampedePress wrote up an nice blogpost about install Node.js for NodeSchool on a raspberry Pi [here](http://stampedepress.org/?p=346). The GIST is: 
+
 1. Use Raspbian
 2. Update to the latest version with `sudo apt-get update` and `sudo apt-get upgrade`¥
 3. Install Node.js from: http://node-arm.herokuapp.com/node_latest_armhf.deb
