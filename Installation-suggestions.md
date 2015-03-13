@@ -2,6 +2,7 @@
 - [Windows](#windows)
 - [Mac](#mac)
 - [Ubuntu/Debian](#ubuntudebian)
+- [Raspberry PI](#raspberrypi)
 
 ## Windows
 
@@ -43,3 +44,9 @@ Note: In our experience it turned out that the `Installer` can come with a broke
 
 The default repository of ubuntu comes with an old version of `node`. Follow the instructions here to make sure you end up with the latest: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions
 
+## RaspberryPI
+
+@StampedePress wrote up an nice blogpost about install Node.js for NodeSchool on a raspberry Pi [here](http://stampedepress.org/?p=346). The GIST is: 
+1. Use Raspbian
+2. Update to the latest version with `sudo apt-get update` and `sudo apt-get upgrade`¥
+3. Install Node.js from: http://node-arm.herokuapp.com/node_latest_armhf.deb
