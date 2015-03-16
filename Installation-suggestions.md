@@ -24,11 +24,12 @@ $ npm install learnyounode -g
 
 
 ## Mac
-
 [[|mac-brew]]
 If you have [homebrew](http://brew.sh/) installed it is recommended to use it to install node
 because it will set your path and permissions settings properly:
 
+[[|xcode]]
+**Important**: If you decide to use brew then you should install xcode **BEFORE** you install brew. It seems like the installation has might have problems if you [try to do it otherwise](https://github.com/nodeschool/discussions/issues/1000).
 ```
 $ brew install node
 ```
