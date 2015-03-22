@@ -4,12 +4,13 @@
 - [Ubuntu/Debian](#ubuntudebian)
 - [Raspberry PI](#raspberrypi)
 
+
 ## Windows
 
 1. Use the [Installer](http://nodejs.org/download/) to install Node.js.
 2. Install [Git](https://msysgit.github.io/)
 
-### Starting
+#### Starting
 
 1.) Open the Node Command prompt: 
 
@@ -21,9 +22,11 @@
 $ npm install learnyounode -g
 ```
 
-### C/C++ compilation
+#### C/C++ compilation
 
 Some workshoppers (or Node modules in general) have [c bindings](https://nodejs.org/api/addons.html) to compile those on windows you will need the [Microsoft Visual Studio](https://www.visualstudio.com/downloads/download-visual-studio-vs#d-2010-express) installed. 
+
+
 
 ## Mac
 [[|mac-brew]]
@@ -43,12 +46,17 @@ If you don't feel like using homebrew you can also use the [Installer](http://no
 
 Note: In our experience it turned out that the `Installer` can come with a broken permissions (`EACCESS` errors). Perhaps the simplest way to deal with this is to [uninstall node](http://stackoverflow.com/questions/9044788/how-do-i-uninstall-nodejs-installed-from-pkg-mac-os-x) and reinstall it using `brew`
 
-### C/C++ installation
+#### C/C++ installation
 Some workshoppers (or Node modules in general) have [c bindings](https://nodejs.org/api/addons.html) to compile those on mac you will need [XCode](https://developer.apple.com/xcode/) installed. 
+
+#### Path
+Some installations show this error: `-bash: javascripting: command not found`. It seems like [this guide](http://architectryan.com/2012/10/02/add-to-the-path-on-mac-os-x-mountain-lion/#.VQ8skSqqqkq) is of good help.
 
 ## Ubuntu/Debian
 
 The default repository of ubuntu comes with an old version of `node`. Follow the instructions here to make sure you end up with the latest: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions
+
+
 
 ## RaspberryPI
 
