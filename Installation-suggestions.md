@@ -57,7 +57,17 @@ Some installations show this error: `-bash: javascripting: command not found`. I
 
 The default repository of ubuntu comes with an old version of `node`. Follow the instructions here to make sure you end up with the latest: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions
 
+Also, some linux distributions install `nodejs` not as `node` executable but as `nodejs`.
 
+In this case you have to manually link to `node` as many packages are programmed after the `node` binary. Something similar also occurs with `python2` not linked to `python`.
+
+In this case you can do an easy symlink. For linux distributions which install package binaries to /usr/bin you can do
+
+```
+ln -s /usr/bin/nodejs /usr/bin/node
+```
+
+(from http://stackoverflow.com/a/20890795/934273)
 
 ## RaspberryPI
 
