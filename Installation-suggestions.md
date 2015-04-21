@@ -13,7 +13,7 @@
 
 #### Starting
 
-1.) Open the Node Command prompt: 
+1.) Open the `Node Command prompt`: 
 
 ![screenshot 2015-01-20 02 34 29](https://cloud.githubusercontent.com/assets/914122/5804848/f505cd3c-a04c-11e4-8680-025d46c45047.png)
 
