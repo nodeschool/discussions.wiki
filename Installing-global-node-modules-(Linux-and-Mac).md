@@ -44,7 +44,7 @@ npm is designed with the most common use-cases in mind.  Most of the time, that 
 
 However, if you're on a VM or something, or if you can't or just don't want to use root for some other reason, then you can tell npm to do a different thing, and it'll obey you, because you are a human who can modify configurations to set up the machine how you want it.
 
-## 2. Another option: take ownership of `/usr/local`
+## 3. Another option: take ownership of `/usr/local`
 
 Another option is to change the ownership of `/usr/local` so that you have permission to write stuff there.  This requires root (administrative super-user) privileges, so it might not be an option in a VM hosting environment, or for other reasons.  You can do that with this command:
 
@@ -58,7 +58,7 @@ I personally do this on my laptop, because I'm the only one who uses this laptop
 
 Keep a file of notes of each thing you change that you aren't entirely sure of, and be very diligent about recording each step.  This way, if one of those changes breaks something, you can use those notes to figure out what might have gone wrong, and if you have to ask someone else for help, you can explain how you got into this state.  Most of the time, that is the first thing they'll ask if they want to help you.
 
-## 3. Another option: Don't use global packages
+## 4. Another option: Don't use global packages
 
 There's usually no need to install something globally.  In fact, it can be a bad idea, especially if you have a bunch of different projects that need different versions of something.  If your tests in one project needs a different version of the test runner than another project, then it would be really annoying to have to re-install a different version each time you switch to working on something else!
 
