@@ -1,6 +1,16 @@
 If you try to run `npm install some-module -g` and you receive `npm ERR! Error: EACCES`, here are some options
 
-## 1. Change your npm prefix to somewhere that your user has permission to write to
+## 1. Try it again with `sudo`
+
+On many operating systems the default npm prefix, which is where npm will put global modules, is in a folder that requires superuser privileges to write to. You can use `sudo` (superuser do) to give npm these permissions.
+
+If you run `npm install some-module -g` and receive and `EACCESS` error, you can try running it again with `sudo` in front, like this:
+
+```
+sudo npm install some-module -g
+```
+
+## 2. Change your npm prefix to somewhere that your user has permission to write to
 
 You can run this command to change the npm prefix, which is where npm will put global modules
 
