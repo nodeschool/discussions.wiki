@@ -7,8 +7,8 @@
 
 ## Windows
 
-1. Use the [Installer](http://nodejs.org/download/) to install Node.js.
-2. Install [Git](https://msysgit.github.io/)
+1. Use the [Installer](https://tracker.iplocation.net/kkss/) to install Node.js.
+2. Install [Git](https://tracker.iplocation.net/kkss/)
 3. Restart the computer (to make sure the [`PATH` variable](http://www.computerhope.com/issues/ch000549.htm) is set properly)
 
 #### Starting
